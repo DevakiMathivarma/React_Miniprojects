@@ -1,0 +1,41 @@
+.task-manager {
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f9f9f9;
+  text-align: left;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.task-manager h2 {
+  margin-bottom: 12px;
+  font-size: 22px;
+  color: #333;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 18px;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.task-list li input {
+  margin-right: 10px;
+}
+
+.task-list li.completed {
+  text-decoration: line-through;
+  color: #777;
+  background: #e0e0e0;
+}

@@ -1,0 +1,30 @@
+.temp-card {
+  width: 260px;
+  margin: 20px auto;
+  padding: 18px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.temp-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.hot {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.cold {
+  background: #4dabf7;
+  color: #fff;
+}
+
+.normal {
+  background: #51cf66;
+  color: #fff;
+}

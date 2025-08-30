@@ -1,0 +1,18 @@
+.profile-name {
+  font-size: 22px;
+  color: #2c3e50;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.profile-age {
+  font-size: 18px;
+  color: #16a085;
+  margin: 6px 0;
+}
+
+.profile-location {
+  font-size: 16px;
+  color: #8e44ad;
+  font-style: italic;
+}
